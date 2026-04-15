@@ -1,0 +1,8 @@
+birdnetlib
+tensorflow-cpu
+librosa
+resampy
+numpy
+google-generativeai
+python-dotenv
+flask-cors
